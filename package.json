@@ -1,0 +1,10 @@
+{
+  "description": "Ember Clash - an original two-player fighting game for the browser. Two fighters, best-of-3 rounds, keyboard versus on one screen.",
+  "engines": { "node": ">=22.18" },
+  "license": "MIT",
+  "name": "ember-clash",
+  "private": true,
+  "scripts": { "build": "node main.ts", "serve": "node serve.ts" },
+  "type": "module",
+  "version": "1.0.0"
+}
